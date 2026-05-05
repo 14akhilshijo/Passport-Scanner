@@ -2,8 +2,18 @@
 //  MRZParser.swift
 //  PassportScanner
 //
-//  Created by Valerio Ferrantelli on 15/10/18.
-//  Copyright © 2018 evict. All rights reserved.
+//  Original author: Valerio Ferrantelli (15/10/18)
+//
+//  © 2025 BITVION TECHNOLOGIES
+//  All rights reserved.
+//
+//  Founder & Lead Developer: Akhil Shijo
+//  📧 mrakhilshijo@gmail.com
+//  📱 +91 8137864105
+//  📍 Idukki, Kerala, India
+//  🌐 https://akhilshijoinnov.site
+//  💼 https://www.linkedin.com/in/akhil-shijo/
+//  🐙 https://github.com/14akhilshijo
 //
 
 import Foundation

@@ -1,9 +1,19 @@
 //
-//  MRZ.swift
+//  MRZ.swift (MRZTD1)
 //  PassportScanner
 //
-//  Created by Edwin Vermeer on 12/5/14.
-//  Copyright (c) 2015. All rights reserved.
+//  Original author: Edwin Vermeer (12/5/14)
+//
+//  © 2025 BITVION TECHNOLOGIES
+//  All rights reserved.
+//
+//  Founder & Lead Developer: Akhil Shijo
+//  📧 mrakhilshijo@gmail.com
+//  📱 +91 8137864105
+//  📍 Idukki, Kerala, India
+//  🌐 https://akhilshijoinnov.site
+//  💼 https://www.linkedin.com/in/akhil-shijo/
+//  🐙 https://github.com/14akhilshijo
 //
 
 import Foundation
